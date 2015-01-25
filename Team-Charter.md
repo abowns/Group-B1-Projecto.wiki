@@ -32,6 +32,10 @@ __While we will have formal titles for each team member, our goal is for everyon
 #Protocols
 
 ##One Small Feature at a Time
+Our group plans to program small chunks of code, making sure they are finished before working on another feature. 
 
 ##Be your own VCM 
 Each member is required to know how to push their own code to the repository. 
+
+##Test Driven Development
+While programming, each member should write a test before they write the code. They should only push their code to the repository when their test passes. 
