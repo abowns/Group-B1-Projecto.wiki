@@ -23,7 +23,7 @@
 * The team shall divide and work evenly. 
 
 #Roles and Responsibilities
-__While we will have formal titles for each team member, our goal is for everyone to be contributing evenly across __different segments of the project. 
+_While we will have formal titles for each team member, our goal is for everyone to be contributing evenly across different segments of the project. _
 
 * Project Manager - Alex Bowns
 * Data Squire - James (Bad Boy) Forsee
