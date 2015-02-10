@@ -32,8 +32,8 @@ Two boxes should appear in browser.
 ##### Preconditions: Be in Google Chrome browser, complete Test Case B1-0-00, have "Snow Data" webpage loaded. 
 
 ##### Steps:
-1) In the "Snow Data" webpage, on the upper toolbar, select "Window", then "Extensions". 
-2) In the new tab click "Load Unpacked Extensions," navigate to the manifest.json and background.js files, click "select". 
+1) In the "Snow Data" webpage, on the upper toolbar, select "Window", then "Extensions".    
+2) In the new tab click "Load Unpacked Extensions," navigate to the manifest.json and background.js files, click "select".    
 3) Open up the Application titled "Snow Data". 
 
 ##### Postcondition: 
@@ -46,7 +46,7 @@ An application should load.
 ##### Precondition: Have completed the first two tests. 
 
 ##### Steps: 
-1) The application that pops up should have a list of links to different snow related data sets. 
+1) The application that pops up should have a list of links to different snow related data sets.    
 2) Click on any link.
 
 ##### Postcondition: 
@@ -58,7 +58,7 @@ Clicking on any link should redirect the user to the appropriate data set.
 ##### Purpose: To ensure that the data is collected. 
 ##### Precondition: Have completed previous three steps. 
 
-##### Steps:
+##### Step:
 1) In the "Snow Data" application, right click, select "inspect element," 
 
 ##### Postcondition: 
