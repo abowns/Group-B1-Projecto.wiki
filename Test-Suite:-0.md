@@ -4,7 +4,7 @@
 
 # Setup Information 
 
-### With a Mac
+## With a Mac
 
 1. Go to group project page
 2. On the right hand side download the zip file.
@@ -14,7 +14,7 @@
 # Tests 
 
 ## Test Case B1-0-00: 
-### Author: Keegan Symmes
+###### Author: Keegan Symmes
 ### Name: Loading the .html file
 ### Purpose: To make sure that the files downloaded properly and the .html page loads in the browser. 
 ### Precondition: Have the project zip file downloaded and moved to a folder in the computer hard drive.
