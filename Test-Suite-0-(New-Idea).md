@@ -31,7 +31,7 @@ Google map should load.
 
 ## Test Case B1-0-02
 ##### Author: 
-Ben Forsee
+Alex Bowns
 ##### Name: 
 Check Working Link
 ##### Purpose: 
