@@ -29,37 +29,19 @@ Have the project zip file downloaded and moved to a folder in the computer hard 
 ##### Postcondition:
 Google map should load. 
 
-## Test Case B1-0-01 
-##### Author: 
-Alex Bowns
-##### Name:
-Loading the Application
-##### Purpose: 
-To make sure the application loads
-##### Preconditions: 
-Be in Google Chrome browser, complete Test Case B1-0-00, have "Snow Data" webpage loaded. 
-
-##### Steps:
-1) In the "Snow Data" webpage, on the upper toolbar, select "Window", then "Extensions".    
-2) In the new tab click "Load Unpacked Extensions," navigate to the manifest.json and background.js files, click "select".    
-3) Open up the Application titled "Snow Data". 
-
-##### Postcondition: 
-An application should load. 
-
 ## Test Case B1-0-02
 ##### Author: 
 Ben Forsee
 ##### Name: 
-Check Working Links
+Check Working Link
 ##### Purpose: 
-To verify that the links listed redirect the user to the correct data sets. 
+To verify that the link listed redirects the user to the correct url. 
 ##### Precondition: 
-Have completed the first two tests. 
+Have the .html page loaded. 
 
 ##### Steps: 
-1) The application that pops up should have a list of links to different snow related data sets.    
-2) Click on any link.
+1) Click on the link. 
+2) Verify that it goes to "onthesnow.com"
 
 ##### Postcondition: 
 Clicking on any link should redirect the user to the an html page of the source of a dataset. 
