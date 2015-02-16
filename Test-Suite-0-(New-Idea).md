@@ -62,20 +62,5 @@ Have completed the first two tests.
 2) Click on any link.
 
 ##### Postcondition: 
-Clicking on any link should redirect the user to the appropriate data set. 
+Clicking on any link should redirect the user to the an html page of the source of a dataset. 
 
-## Test Case B1-0-03
-##### Author: 
-Keegan Symmes
-##### Name: 
-Display (Messy) Machine Readable Data 
-##### Purpose: 
-To ensure that the data is collected. 
-##### Precondition: 
-Have completed previous three steps. 
-
-##### Step:
-1) In the "Snow Data" application, right click, select "inspect element," 
-
-##### Postcondition: 
-In the console there should be machine readable data in the "Elements" tab. 
