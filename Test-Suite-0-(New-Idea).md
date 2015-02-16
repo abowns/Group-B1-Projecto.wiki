@@ -15,7 +15,7 @@
 
 ## Test Case B1-0-00: 
 ##### Author: 
-Keegan Symmes
+Alex Bowns
 ##### Name: 
 Loading the .html file
 ##### Purpose: 
