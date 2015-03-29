@@ -24,7 +24,7 @@ To check that our icons appear on the map correctly
 1. Have downloaded folder
 2. Be in Group-B1-Projecto
 
-##### Step: 
+##### Steps: 
 1. Navigate to folder of 'Group-B1-Projecto' 
 2. Open up Google Chrome and drag map.html into browser.
 
@@ -50,9 +50,21 @@ Ensure that map icons are clickable
 A pop up will appear on top of the map displaying a graph of snowfall data for Mt. Hood Meadows from 2006-2014. The graph values for the graph will be the same are the values appearing for mt-hood-meadows in the Google Fusion Table at: https://www.google.com/fusiontables/DataSource?docid=1nFQblJQ-eNFXl1Ey2FIGegxrkORnSoCNkCc3iKyv&pli=1#rows:id=1
 
 ## Test Case B1-2-02: 
-##### Author: Ben Forsee
+##### Author: 
+Ben Forsee
 ##### Name: 
-Application Extension
+Chrome Application Extension
 ##### Purpose: 
 Verify that the visual representation can be displayed as a chrome app 
 ##### Precondition: 
+1. Have map.html running in the chrome browser window.
+2. Completed test case B1-2-00.
+
+#### Steps:
+1. Go to the tool bar, navigate to "Window", click "Extensions"
+2. A new page should open, click the box "Load Unpacked Extension" 
+3. Navigate to the Group-B1-Projecto folder, open it, click "Select" in the bottom right corner
+4. A new extension titled, "Annual Snowfall Data" will appear in the list of extensions, click the "Launch" link.
+
+#### Result:
+The same interactive visualization should appear as a Google Chrome App. 
