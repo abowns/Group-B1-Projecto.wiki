@@ -30,7 +30,7 @@ To check that our icons appear on the map correctly
 2. Open up Google Chrome and drag window.html into browser.
 
 #### Result:
-The map loaded under the title bar should have icons located around the world. Upon zooming in and out of the map or moving map location, the icons should stay in the same geographical location. 
+In the lefthand box, under the title bar, a map will be loaded, it will have snowflake icons located around the at the correct geographic locations of the mountain resorts. Upon zooming in and out of the map or moving map location, the icons should stay in the same geographical location. 
 
 ## Test Case B1-2-01: 
 ##### Author: 
