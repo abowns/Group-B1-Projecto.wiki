@@ -5,6 +5,7 @@
 # Setup Information 
 
 1. Go to group project page
+2. Select the branch "scramble" 
 2. On the right hand side download the zip file.
 3. Check "downloads" in your finder application. 
 4. Open the zip
