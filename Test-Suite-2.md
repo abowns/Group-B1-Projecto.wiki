@@ -26,7 +26,7 @@ To check that our icons appear on the map correctly
 
 ##### Steps: 
 1. Navigate to folder of 'Group-B1-Projecto' 
-2. Open up Google Chrome and drag map.html into browser.
+2. Open up Google Chrome and drag window.html into browser.
 
 #### Result:
 The map loaded under the title bar should have icons located around the world. Upon zooming in and out of the map or moving map location, the icons should stay in the same geographical location. 
@@ -35,19 +35,19 @@ The map loaded under the title bar should have icons located around the world. U
 ##### Author: 
 Alex Bowns
 ##### Name: 
-Usable icons
+View-able Graph
 ##### Purpose: 
-Ensure that map icons are clickable
+Ensure that the line chart is displayed
 ##### Precondition: 
 1. Have completed Test Case B1-2-00.
-2. Still have map.html opened in chrome. 
+2. Still have window.html opened in chrome. 
 
 ##### Step: 
-1. Click on any of the icons appearing on the map.
+1. Hover over various point on the line graph being displayed.
 
 
 #### Result:
-A pop up will appear on top of the map displaying a graph of snowfall data for Mt. Hood Meadows from 2006-2014. The graph values for the graph will be the same are the values appearing for mt-hood-meadows in the Google Fusion Table at: https://www.google.com/fusiontables/DataSource?docid=1nFQblJQ-eNFXl1Ey2FIGegxrkORnSoCNkCc3iKyv&pli=1#rows:id=1
+A chart is displaying a graph of snowfall data for Mt. Hood Meadows from 2006-2014. The graph values for the graph will be the same are the values appearing for mt-hood-meadows in the Google Fusion Table at: https://www.google.com/fusiontables/DataSource?docid=1nFQblJQ-eNFXl1Ey2FIGegxrkORnSoCNkCc3iKyv&pli=1#rows:id=1
 
 ## Test Case B1-2-02: 
 ##### Author: 
@@ -57,7 +57,7 @@ Chrome Application Extension
 ##### Purpose: 
 Verify that the visual representation can be displayed as a chrome app 
 ##### Precondition: 
-1. Have map.html running in the chrome browser window.
+1. Have window.html running in the chrome browser window.
 2. Completed test case B1-2-00.
 
 #### Steps:
