@@ -9,24 +9,24 @@
 2. On the right hand side download the zip file.
 3. Check "downloads" in your finder application. 
 4. Open the zip
-5. Move the folder Group-B1-Projecto to a region of preference
+5. Move the folder Group-B1-Projecto-scramble to a region of preference
 6. Open the folder
 
 # Tests 
 
 ## Test Case B1-2-00: 
 ##### Author: 
-Keegan Symmes 
+Ben Forsee 
 ##### Name: 
 Icons on Map
 ##### Purpose: 
 To check that our icons appear on the map correctly 
 ##### Precondition: 
 1. Have downloaded folder
-2. Be in Group-B1-Projecto
+2. Be in Group-B1-Projecto-scramble
 
 ##### Steps: 
-1. Navigate to folder of 'Group-B1-Projecto' 
+1. Navigate to folder of 'Group-B1-Projecto-scramble' 
 2. Open up Google Chrome and drag window.html into browser.
 
 #### Result:
@@ -64,7 +64,7 @@ Verify that the visual representation can be displayed as a chrome app
 #### Steps:
 1. Go to the tool bar, navigate to "Window", click "Extensions"
 2. A new page should open, click the box "Load Unpacked Extension" 
-3. Navigate to the Group-B1-Projecto folder, open it, click "Select" in the bottom right corner
+3. Navigate to the Group-B1-Projecto-scramble folder, open it, click "Select" in the bottom right corner
 4. A new extension titled, "Annual Snowfall Data" will appear in the list of extensions, click the "Launch" link.
 
 #### Result:
