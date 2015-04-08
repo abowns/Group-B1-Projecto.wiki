@@ -56,7 +56,7 @@ Ben Forsee
 ##### Name: 
 Chrome Application Extension
 ##### Purpose: 
-Verify that the visual representation can be displayed as a chrome app 
+Verify that part of the visual representation can be displayed as a chrome app 
 ##### Precondition: 
 1. Have window.html running in the chrome browser window.
 2. Completed test case B1-2-00.
@@ -68,4 +68,4 @@ Verify that the visual representation can be displayed as a chrome app
 4. A new extension titled, "Annual Snowfall Data" will appear in the list of extensions, click the "Launch" link.
 
 #### Result:
-The same interactive visualization should appear as a Google Chrome App. 
+The same interactive visualization should appear as a Google Chrome App. The line chart will not be displayed, but it will by the next test session.  
